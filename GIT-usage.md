@@ -1,5 +1,9 @@
 Basic commands used
 
+git clone "http:/../.git"
+
+git pull origin -> for updating the git
+
 git remote add origin https://github.com/vinaysimhabn/docs.git
 git branch -M main
 
@@ -32,9 +36,15 @@ git commit --amend --author="Vinay Simha BN <simhavcs@gmail.com>"
 git config --global user.email
 git commit --amend --author="Vinay Simha BN <simhavcs@gmail.com>"
 
+$ git config --global user.name "Vinay Simha BN"
+$ git config --global user.email simhavcs@gmail.com
+
 git format-patch <git-id>
 
 git log
+
+git config --list
+will list the .gitconfig contents
 
 .gitconfig
 ---
