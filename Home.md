@@ -1,7 +1,7 @@
 Welcome to the docs wiki!
 
 Planning to write technical docs regarding - 
-GIT usage
+-GIT usage
 kernel upstreaming
 GPIO
 PWM
