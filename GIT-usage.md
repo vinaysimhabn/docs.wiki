@@ -175,4 +175,4 @@ git commit --signoff Vinay Simha BN <simhavcs@gmail.com>
 Signed-off-by: Vinay Simha BN <simhavcs@gmail.com>
 
 $ git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git
-# Clones the wiki locally
+Clones the wiki locally
