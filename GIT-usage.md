@@ -168,3 +168,6 @@ Renders a graph of the selected branches, only showing a summary by filtering on
 
 git commit --signoff Vinay Simha BN <simhavcs@gmail.com>
 Signed-off-by: Vinay Simha BN <simhavcs@gmail.com>
+
+$ git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git
+# Clones the wiki locally
