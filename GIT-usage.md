@@ -164,3 +164,7 @@ git pull = git fetch + git merge against tracking upstream branch.
 git pull --rebase = git fetch + git rebase against tracking upstream branch.
 
 git log --graph --oneline --decorate --simplify-by-decoration [branch]
+Renders a graph of the selected branches, only showing a summary by filtering on commits that are pointed to by refs - giving a birds eye view of your tree.﻿
+
+git commit --signoff Vinay Simha BN <simhavcs@gmail.com>
+Signed-off-by: Vinay Simha BN <simhavcs@gmail.com>
