@@ -116,3 +116,51 @@ patch -p1 < *.patch ; To apply the patch
 
 git apply --reject *.patch
 fix the .rej, then commit it
+
+git cherry-pick <commit-id>
+commit from a branch and applying it to another branch
+git cherry-pick <first commitid>..<last commitid>
+
+git archive remotes/origin/<branch-name> | gzip > <branch-name>.tar.gz
+archive will not have git information, no git log will be available
+
+git bundle create <origin>/<branch-name>.bundle <branch-name>
+.bundle will have the git information, git log will be available
+
+to untar the branch
+git clone <branch-name>.bundle <origin/folderName> -b <branch-name>
+or
+git clone <branch-name>.bundle -b <branch-name>
+
+git show
+shows the last git commit
+
+git format-patch -1 <id>
+A patch will be created based on the <id>
+
+#git fetch origin1 <branch-name>
+ex: git fetch origin1 <branch-name>
+#git fetch --all
+will fetch all the branches of origins
+
+to create a new branch from origin
+#git checkout -b test-branch origin/test-branch
+
+git branch -m newname
+To rename branch
+
+git send-email -1 annotate
+git send-email -1 <commit-id> --annotate
+
+git send-email --cc-cmd=scripts/get_maintainer.pl -1
+
+git tag -a <branch-name> <id>
+tag based on specific commit -id
+git tag -a <branch-2>
+
+git push --tags
+
+git pull = git fetch + git merge against tracking upstream branch.
+git pull --rebase = git fetch + git rebase against tracking upstream branch.
+
+git log --graph --oneline --decorate --simplify-by-decoration [branch]
