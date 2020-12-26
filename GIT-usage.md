@@ -7,6 +7,8 @@ git pull origin -> for updating the git
 git remote add origin https://github.com/vinaysimhabn/docs.git
 git branch -M main
 
+git remote remove origin
+
 git push -u origin main
 
 git status
@@ -24,8 +26,10 @@ git remote -v
 git pull
 
 git reset --hard HEAD~1
+hard reset, 1 commit will be reverted 
 
 git reset HEAD~1
+soft reset, 1 commit will be reverted with changes included
 
 Date commit update
 GIT_COMMITTER_DATE="`date`" git commit --amend --date "`date`"
@@ -38,6 +42,7 @@ git commit --amend --author="Vinay Simha BN <simhavcs@gmail.com>"
 
 $ git config --global user.name "Vinay Simha BN"
 $ git config --global user.email simhavcs@gmail.com
+$ git config --global core.editor "vim"
 
 git format-patch <git-id>
 
@@ -108,3 +113,6 @@ To apply the patches in the sequence order
 
 patch -p1 < *.patch --dry-run ; To check the patch applies or not
 patch -p1 < *.patch ; To apply the patch
+
+git apply --reject *.patch
+fix the .rej, then commit it
