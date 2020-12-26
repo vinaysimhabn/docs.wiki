@@ -153,6 +153,12 @@ git send-email -1 <commit-id> --annotate
 
 git send-email --cc-cmd=scripts/get_maintainer.pl -1
 
+git send-email --cc-cmd=scripts/get_maintainer.pl -2 --subject-prefix="PATCH v4" --annotate
+annotate will help to modify the contents of the subject cover letter
+
+git send-email -2 --subject-prefix="PATCH v4" --cover-letter --annotate
+To add cover letter
+
 git tag -a <branch-name> <id>
 tag based on specific commit -id
 git tag -a <branch-2>
