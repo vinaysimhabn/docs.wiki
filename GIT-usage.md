@@ -62,6 +62,7 @@ will list the .gitconfig contents
         smtpserver = smtp.gmail.com
         smtpuser = simhavcs@gmail.com
         smtpserverport = 587
+        smtppass = <password>
         confirm = auto
 [http]
     sslverify = false
@@ -71,8 +72,6 @@ will list the .gitconfig contents
         branch = auto
         status = auto
         diff = auto
-#[diff]
- #       external = ~/git_diff_wrapper
 [pager]
         diff =
 [core]
