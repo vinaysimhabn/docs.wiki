@@ -102,3 +102,9 @@ will list the .gitconfig contents
         rev = log -1 --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'
 
 ---
+
+git am *.patch
+To apply the patches in the sequence order
+
+patch -p1 < *.patch --dry-run ; To check the patch applies or not
+patch -p1 < *.patch ; To apply the patch
