@@ -1,0 +1,1 @@
+thermal and temperature sensors, hardware monitor(fan and heater)
