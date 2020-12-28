@@ -32,9 +32,13 @@ example: committing format of a patch, v1-vn is the tracker for the patch
 
 ----------------------------------------------
  <_subject> : min description
+
 ......
+
 ......
+
 Detailed description 
+
 ......
 
 - vn minimum description
