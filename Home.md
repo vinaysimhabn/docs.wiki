@@ -16,7 +16,7 @@ Planning to write technical docs regarding -
 * [[leds]]
 * [[gsbis]]
 * [[drm]]
-* [[lvds - panel bring-ups]]
+* [[LVDS  Panel Bring-up]]
 * [[hdmi - edid, preferred, best, dtd, audio]]
 * [[dsi - panel drivers, dual dsi]]
 * [[dsi panel drivers, video and command panel]]
