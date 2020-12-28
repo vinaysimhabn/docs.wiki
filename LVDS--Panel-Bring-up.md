@@ -58,5 +58,7 @@ display/panel/lvds.yaml
 
 display/panel/advantech,idk-1110wr.yaml
 
+display/panel/panel-simple.yaml
+
 
 
