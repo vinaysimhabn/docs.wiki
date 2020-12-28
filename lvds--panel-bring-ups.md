@@ -1,0 +1,48 @@
+**Low-voltage differential signaling (LVDS) Panel bring-up **
+
+In general LVDS panels will have 40 pins.
+
+Pin 1 - GND/Manufacturer specific
+
+Pins ( 5, 34, 37 ) No Connection - NC
+
+**LCD module/Driver Circuit(VDD)**
+
+Pin 2,3 - VDD
+
+Pin 4. VEDID(DDC 3.3V),
+
+Pin 6. clk EEDID (DDC Clock), 7. DATA EEDID(DDC Data)
+
+**LVDS differential Data Inputs**
+
+Pins (odd -, odd +) 0-(8,9) 1-(11, 12) 2-(14,15) 3-(17,18) , GND-(10,13,16,19)
+
+Pins (Even -, Even +) 0-(20,21) 1-(23, 24) 2-(26,27) 3-(29,30) , GND-(22,25,28,31)
+
+Even pixels will be used only in the case of Dual lane LVDS
+
+Pin 32, 33 - GND
+
+**LED Backlight system (VLED)**
+
+35 VLED_EN - LED enable pin/ Backlight Enable
+
+36 PWM - For Back-light control
+
+38.39.40 - VDDLED (LED POWER supply ~12V)
+
+In the driver with any architecture/platform, try the below procedure to bring-up the panel
+
+- Enable the LED enable pin and pwm/gpio connected to PWM.
+
+- Enable the voltage regulators for VDDLEDs(typical 7-12V) and VDD (typical 3.3V)
+
+- Read the EDID of the panel if available at address 0xA0 or configure the panel values, active display area based on the specification
+
+ PixelClock
+
+ hactive, hblank, hsync-offset, hsync-pulsewidth, himagesize(mm)
+
+ vactive, vblank, vsync-offset, vsync-pulsewidth, vimagesize(mm)
+
