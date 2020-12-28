@@ -27,5 +27,5 @@ Planning to write technical docs regarding -
 * [[fuel gauge]]
 * [[charger driver]]
 * [[interface external charger and fuel gauge]]
-* [[thermal and temperature sensors, hardware monitor(fan and heater)]]
+* [[Thermal-Temperature Sensors, Hardware monitor(fan and heater)]]
 * [[Internet speed(dsl, optical) and cables(cat5 series)]]
