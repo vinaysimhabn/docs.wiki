@@ -31,18 +31,24 @@ mention the revision changes
 example: committing format of a patch, v1-vn is the tracker for the patch
 
 ----------------------------------------------
-<subject> : min description
+ <_subject> : min description
+......
 ......
 Detailed description 
-.........
+......
+
 - vn minimum description
 .
 .
 - v1 minimum description
 .......
+
 Signed-off-by: Vinay Simha BN <simhavcs@gmail.com>
+
 Reviewed-by: 
+
 Reviewed-by: 
+
 ..
 ---
 v1:
