@@ -60,5 +60,4 @@ display/panel/advantech,idk-1110wr.yaml
 
 display/panel/panel-simple.yaml
 
-
-
+display/panel/panel-common.yaml
