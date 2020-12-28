@@ -44,7 +44,7 @@ In the driver with any architecture/platform, try the below procedure to bring-u
 
 - Read the EDID of the panel if available at address 0xA0 or configure the panel timing values, active display area based on the specification
 
-- Configure the data driver is RGB 6-bits or 8-bits
+- Configure the data driver : RGB 6-bits or 8-bits
 
 - Configure the LVDS Input Data Format either JEIDA/VESA
 
