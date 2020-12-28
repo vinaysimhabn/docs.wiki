@@ -1,6 +1,8 @@
 In this topic will talk about how temperature sensor attached to thermal zone, thermal zone created with trips(alert, critical) and heater/fan used to control the system temperature (hardware monitoring).
 
-Refer hardware monitor and thermal zones - https://www.kernel.org/doc/Documentation/hwmon/sysfs-interface https://www.kernel.org/doc/Documentation/thermal/sysfs-api.txt
+Refer hardware monitor and thermal zones 
+- https://www.kernel.org/doc/Documentation/hwmon/sysfs-interface 
+- https://www.kernel.org/doc/Documentation/thermal/sysfs-api.txt
 
 Basically our requirement was to control a display bridge(dsi2hdmi-adv7535) chip on/off in a platform(APQ8016) according to the specification.
 APQ8016 CPU temperature range is up-to -30 degree Centigrade, But adv7535 temperature range is -10 to +85 deg C. So bridge chip should be OFF when temperature goes below -10, though the whole system can be working until -30.
@@ -44,5 +46,6 @@ temp_sensor_u49: tmp@49 {
 gpio-heater used to on/off the heater based on ( temperature < hysteresis || temperature > trip_temp) of thermal zone hdmi-thermal.
 Bridge chip changed from DRM_CONNECTOR_POLL_HPD to DRM_CONNECTOR_POLL_CONNECT | DRM_CONNECTOR_POLL_DISCONNECT in _detect of the drm framework.
 
-Refer this for src details https://github.com/vinaysimhabn/kernel-msm/commits/kernel-19.01-itr63b0-thermal
-https://github.com/vinaysimhabn/kernel-msm/commit/039d07f6e12558b8ef358f4e335d0b4ca2186450
+Refer this for src details 
+-https://github.com/vinaysimhabn/kernel-msm/commits/kernel-19.01-itr63b0-thermal
+-https://github.com/vinaysimhabn/kernel-msm/commit/039d07f6e12558b8ef358f4e335d0b4ca2186450
