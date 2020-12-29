@@ -50,7 +50,7 @@ git log
 
 git config --list
 will list the .gitconfig contents
-
+----------------------------------------
 .gitconfig
 ---
 [user]
@@ -106,7 +106,7 @@ will list the .gitconfig contents
         rev = log -1 --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'
 
 ---
-
+----------------------------------------
 git am *.patch
 To apply the patches in the sequence order
 
@@ -147,6 +147,8 @@ to create a new branch from origin
 
 git branch -m newname
 To rename branch
+
+----------------------------------------
 
 git send-email -1 annotate
 git send-email -1 <commit-id> --annotate
