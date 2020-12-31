@@ -99,34 +99,23 @@ Video Mode Panels - Dumb, Uni-Direction communication, costs less.
 
 DSI Panel pinouts in general will have 
 
-LCD power supply
-
-LCD IDs
-
-RESET Pin
-
-LED EN
-
-LED Backlight Power supply
-
-PWM
-
-MIPI DATA +/- [0,1,2,3], CLK +/-
-
-GND
-
-NC
+- LCD power supply
+- LCD IDs
+- RESET Pin
+- LED EN
+- LED Backlight Power supply
+- PWM
+- MIPI DATA +/- [0,1,2,3], CLK +/-
+- GND
+- NC
 
 -----------------------------
 Touchscreen related pins if touchinterface available
 
-Touch Power supply
-
-RESET
-
-IRQ
-
-I2C SCL, SDA
+- Touch Power supply
+- RESET
+- IRQ
+- I2C SCL, SDA
 
 Panels will have Driver IC, We need to configure this IC for panel bring-up
 
@@ -191,7 +180,7 @@ Reference panel drivers
 
 2. https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-sda845-5.4.41-dcsRead/drivers/gpu/drm/panel/panel-auo-at-t070d61-39ta-b1.c
 
-https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-4.9-ifc6401_dsi1_2/drivers/gpu/drm/panel/panel-otm8018b.c
+   https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-4.9-ifc6401_dsi1_2/drivers/gpu/drm/panel/panel-otm8018b.c
 
 3. https://android.googlesource.com/kernel/msm/+/android-msm-seed-3.10-n-preview-4/arch/arm/boot/dts/qcom/dsi-panel-otm8018b-fwvga-video.dtsi
 
