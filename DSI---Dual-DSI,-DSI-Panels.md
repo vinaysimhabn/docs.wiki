@@ -2,9 +2,16 @@ Display Serial Interface (DSI) is specification by Mobile Industry Processor Int
 -----------------------------
 
 DSI 1.01 - 1Gbps/lane 
-TODO - to add the versions and speed
 
-DSI Controller - DSI PHY 
+D-PHY 1.01 (1.0Gbps/lane)
+
+D-PHY 1.1  (1.5Gbps/lane)
+
+D-PHY 1.2  (2.5Gbps/lane)
+
+D-PHY 2.0  (4.5Gbps/lane)
+
+**DSI Controller - DSI PHY **
 
 DSI Pinouts: 
 
