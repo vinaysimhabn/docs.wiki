@@ -24,4 +24,3 @@ Planning to write technical docs regarding -
 * [[analog audio - alsa configuration]]
 * [[Power Management - Fuel gauge, Charger]]
 * [[Thermal-Temperature Sensors, Hardware monitor(fan/heater)]]
-* [[Internet speed(DSL, optical) and cables(cat5 series)]]
