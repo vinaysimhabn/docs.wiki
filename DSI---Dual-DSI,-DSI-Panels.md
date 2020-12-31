@@ -82,8 +82,9 @@ LANE0 used for DSI R/Wcommunication.
 
 **DSI Panels - Command Mode and Video Mode Panels**
 
-Command Mode Panels - Smart, Bi-directional communication, External RAM, self refresh, save more power, costs higher, This can be converted to video mode panel based on the settings of the panel
-Video Mode Panels - Dumb, Uni-Direction communication, costs less
+Command Mode Panels - Smart, Bi-directional communication, External RAM, self refresh, save more power, costs higher, This can be converted to video mode panel based on the settings of the panel.
+
+Video Mode Panels - Dumb, Uni-Direction communication, costs less.
 
 -----------------------------
 
