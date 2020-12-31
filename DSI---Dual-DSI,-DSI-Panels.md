@@ -11,6 +11,8 @@ D-PHY 1.2  (2.5Gbps/lane)
 
 D-PHY 2.0  (4.5Gbps/lane)
 
+-----------------------------
+
 DSI Controller - DSI PHY
 
 DSI Pinouts: 
@@ -185,12 +187,12 @@ https://github.com/vinaysimhabn/msm/commit/e2bde4d46cca1d95354bf8348f155195d9058
 -----------------------------
 Reference panel drivers
 
-drivers/gpu/drm/panel/panel-jdi-lt070me05000.c
+1. drivers/gpu/drm/panel/panel-jdi-lt070me05000.c
 
-https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-sda845-5.4.41-dcsRead/drivers/gpu/drm/panel/panel-auo-at-t070d61-39ta-b1.c
+2. https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-sda845-5.4.41-dcsRead/drivers/gpu/drm/panel/panel-auo-at-t070d61-39ta-b1.c
 
 https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-4.9-ifc6401_dsi1_2/drivers/gpu/drm/panel/panel-otm8018b.c
 
-https://android.googlesource.com/kernel/msm/+/android-msm-seed-3.10-n-preview-4/arch/arm/boot/dts/qcom/dsi-panel-otm8018b-fwvga-video.dtsi
+3. https://android.googlesource.com/kernel/msm/+/android-msm-seed-3.10-n-preview-4/arch/arm/boot/dts/qcom/dsi-panel-otm8018b-fwvga-video.dtsi
 
-https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-4.9-ifc6401_dsi1_2/drivers/gpu/drm/panel/panel-jdi-acx450akm-7.c
+4. https://github.com/vinaysimhabn/kernel-msm/blob/qcomlt-4.9-ifc6401_dsi1_2/drivers/gpu/drm/panel/panel-jdi-acx450akm-7.c
