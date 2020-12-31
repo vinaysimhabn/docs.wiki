@@ -11,7 +11,7 @@ D-PHY 1.2  (2.5Gbps/lane)
 
 D-PHY 2.0  (4.5Gbps/lane)
 
-**DSI Controller - DSI PHY **
+DSI Controller - DSI PHY
 
 DSI Pinouts: 
 
