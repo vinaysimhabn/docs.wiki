@@ -129,7 +129,7 @@ To bring-up the DSI panel try the below procedure
 - configure the porch values for the panel
 - Get the panel on/off commands to configure the panel, usually this will be the "DRIVER IC" configuration, configure in the driver
 
-- configure the lanes 0-3, format - RGB888, traffic_mode - burst/sync_pulse, clk_continuous/clk_non_continuous, low-power mode, bllp_power mode
+- configure the lanes 0-3, format - RGB888, traffic_mode - burst/sync_pulse, clk_continuous/clk_non_continuous, low-power mode, bllp_power mode, dsi-phy-timings, clk_pre, clk_post.
 
 - Try to readback from the panel - 
 
