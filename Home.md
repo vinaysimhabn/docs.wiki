@@ -12,7 +12,7 @@ Planning to write technical docs regarding -
 * [[gsbis]]
 * [[drm]]
 * [[LVDS  Panel Bring-up]]
-* [[HDMI DP]]
+* [[HDMI DisplayPort(DP)]]
 * [[DSI - Dual DSI, DSI Panels]]
 * [[USB 3 - Gen1, Gen2 Type-c/DP/PD]]
 * [[Bridge drivers - dsi2lvds, dsi2hdmi, lvds2hdmi]]
