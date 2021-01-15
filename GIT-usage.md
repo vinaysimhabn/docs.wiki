@@ -32,7 +32,7 @@ git reset HEAD~1
 soft reset, 1 commit will be reverted with changes included
 
 Date commit update
-GIT_COMMITTER_DATE="`date`" git commit --amend --date "`date`"
+GIT_COMMITTER_DATE="\`date\`" git commit --amend --date "\`date\`"
 
 Author update
 git commit --amend --author="Vinay Simha BN <simhavcs@gmail.com>"
