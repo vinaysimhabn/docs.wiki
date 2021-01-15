@@ -25,6 +25,9 @@ coaxial cable (up to 90 meters) or over fiber (more than 100 meters).
 
 - Ethernet signals can be carried in HDMI
 
+- HDMI can support upto 8 bit,  16.7Million Colours, 256x256x256 = 16,777,216 , 256 level per channel
+
+
 ***
 
 DisplayPort 1.2: 4K@60Hz, some 1.2a ports may also support AMD's FreeSync, DP 1.2 cable is 17.28 Gbps
@@ -45,6 +48,9 @@ If you need to cover a distance of up to 15 meters, you are limited to 1080p res
 - Audio return signal not available in DP
 - VGA, Single-link DVI or HDMI adapters supported in DP
 - Multiple monitors can be driven by DP - Single DP can drive upto 4 monitors at 1920x1200 resolution.
+- DP supports upto 10 bits, 1.07Billion colours, 1024x1024x1024 = 1,073,741,824 , 1024 levels per channel
+
+
 
 In terms of image quality, there is virtually no difference between HDMI and DP.
 
