@@ -149,8 +149,10 @@ git branch -m newname
 To rename branch
 
 ----------------------------------------
+apt-get install git-email
 
 git send-email -1 annotate
+
 git send-email -1 <commit-id> --annotate
 
 git send-email --cc-cmd=scripts/get_maintainer.pl -1
